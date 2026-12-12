@@ -1,0 +1,35 @@
+# Личные документы, книги и ключи
+/my_files/
+/books/
+/corpus/
+/questions.jsonl
+env.txt
+.env
+.env.*
+*.pem
+*.key
+
+# Локальная документация и второй ноутбук
+/[Cc][Hh][Aa][Nn][Gg][Ee][Ll][Oo][Gg].md
+/[Rr][Ee][Pp][Oo][Rr][Tt].md
+/[Rr][Ee][Qq][Uu][Ee][Ss][Tt]*.md
+/README.local.md
+/codex_*.md
+/minilm_top5_comparison.ipynb
+*.local.ipynb
+
+# Результаты экспериментов, модели и индексы
+/runs/
+/results/
+/models/
+/.index-cache/
+
+# Окружение и временные файлы
+/.venv/
+/.vscode/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+Thumbs.db
